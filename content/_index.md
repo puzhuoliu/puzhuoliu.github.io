@@ -241,6 +241,14 @@ sections:
   #   design:
   #     columns: '2'
   #     view: card
+  - block: markdown
+    id: preprints
+    content:
+      title: Preprints
+      text: |-
+        {{< preprints >}}
+    design:
+      columns: '2'
   - block: collection
     id: featured
     content:

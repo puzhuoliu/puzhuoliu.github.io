@@ -16,6 +16,9 @@ main:
   - name: Experience
     url: '#exp'
     weight: 15
+  - name: Preprints
+    url: '#preprints'
+    weight: 18
   - name: Publications
     url: '#featured'
     weight: 20
