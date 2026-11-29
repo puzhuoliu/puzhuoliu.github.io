@@ -2,6 +2,8 @@
 
 首页 Preprints 位于 Publications 之前，仅展示 `content/preprint/` 下的论文，按日期倒序排列。标题直接链接到 arXiv，不生成论文详情页，也不混入 Publications。
 
+默认显示最新 4 篇；超过 4 篇时可用 Show all 展开其余论文，再用 Show less 收起。
+
 每篇论文创建 `content/preprint/<slug>/index.md`：
 
 ```yaml
