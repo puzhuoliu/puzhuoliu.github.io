@@ -68,6 +68,9 @@ sections:
       #   Leave other parameters empty if not required.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: 'Our paper "Checked but Not Enforced: Understanding and Detecting Permission-Check Bypass in Agent Harnesses" was accepted by USENIX Security 2027!'
+          date_start: '2026-12-01'
+          organization:
         - title:  Our paper "Generating Adversarial Network Traffic via Multi-Model Guided Adversarial Diffusion" was accepted by TDSC!
           date_start: '2026-10-01'
           organization:
