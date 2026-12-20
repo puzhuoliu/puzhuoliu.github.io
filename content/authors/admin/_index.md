@@ -117,12 +117,34 @@ If my research aligns with your interests, please don’t hesitate to reach out 
 {style="text-align: justify;"}
 
 <div class="research-interests">
-  <b class="research-title">Research Interests: QS for Cyber-Physical & Unmanned & Intelligent Systems</b>
+  <b class="research-title">Research Interests: Software Quality and Systems Security</b>
   
   <ul style="margin-top: 0; padding-left: 20px; font-size: 16px;">
-    <li>(Industrial) Internet of Things Systems [<a href="https://puzhuoliu.github.io/publication/liuarmor/">TOSEM'24</a>, <a href="https://puzhuoliu.github.io/publication/liufits/">ASPLOS'24</a>, <a href="https://puzhuoliu.github.io/publication/liu-2023-harnessing/">TOSEM'25</a>, <a href="https://puzhuoliu.github.io/publication/bridge/">S&P'26</a>, <a href="https://puzhuoliu.github.io/publication/firmware/">NDSS'26</a>, <a href="https://puzhuoliu.github.io/publication/bond/">Security'26</a>]</li>
-    <li>Autonomous Unmanned Systems [<a href="https://puzhuoliu.github.io/publication/adgfuzz/">NDSS'26</a>]</li>
-    <li>AI Infrastructure & Agentic Systems [<a href="https://puzhuoliu.github.io/publication/mcpsec/">TDSC'26</a>, <a href="https://puzhuoliu.github.io/publication/agentmemory/">CCS'26</a>]</li>
+    <li>
+      Firmware &amp; Embedded Systems Security
+      [<a href="/publication/liuarmor/">Armor (TOSEM'24)</a>,
+      <a href="/publication/liufits/">FITS (ASPLOS'23)</a>,
+      <a href="/publication/liu-2023-harnessing/">LATTE (TOSEM'25)</a>,
+      <a href="/publication/bridge/">Bridge (S&amp;P'26)</a>,
+      <a href="/publication/firmware/">FIRMWELL (NDSS'26)</a>,
+      <a href="/publication/bond/">Bond (Security'26)</a>]
+    </li>
+    <li>
+      Agent Security &amp; Runtime Assurance
+      [<a href="/publication/checked-but-not-enforced/">ApermChecker (Security'27)</a>,
+      <a href="/publication/agentmemory/">MemPoison (CCS'26)</a>,
+      <a href="/publication/mcpsec/">MCPXkit (TDSC'26)</a>]
+    </li>
+    <li>
+      Security Testing for Autonomous &amp; Networked Systems
+      [<a href="/publication/adgfuzz/">ADGFUZZ (NDSS'26)</a>,
+      <a href="/publication/advertdsc/">MMAD (TDSC'26)</a>]
+    </li>
+    <li>
+      Program Reduction &amp; Automated Debugging
+      [<a href="/publication/zhenyang/">T-Rec (TOSEM'25)</a>,
+      <a href="/publication/icse27/">ASTRA (ICSE'27)</a>]
+    </li>
   </ul>  
 </div>
 
