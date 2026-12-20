@@ -117,7 +117,7 @@ If my research aligns with your interests, please don’t hesitate to reach out 
 {style="text-align: justify;"}
 
 <div class="research-interests">
-  <b class="research-title">Research Interests: Software Quality and Systems Security</b>
+  <b class="research-title">Research Interests: QS for Cyber-Physical &amp; Unmanned &amp; Agentic Systems</b>
   
   <ul style="margin-top: 0; padding-left: 20px; font-size: 16px;">
     <li>
