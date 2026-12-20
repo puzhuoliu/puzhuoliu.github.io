@@ -68,6 +68,9 @@ sections:
       #   Leave other parameters empty if not required.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: 'Our paper "Agentic Program Reduction" was accepted at ICSE 2027!'
+          date_start: '2026-12-01'
+          organization:
         - title: 'Our paper "Checked but Not Enforced: Understanding and Detecting Permission-Check Bypass in Agent Harnesses" was accepted by USENIX Security 2027!'
           date_start: '2026-12-01'
           organization:
